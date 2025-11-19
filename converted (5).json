@@ -1,0 +1,187 @@
+[
+  {
+    "name": "Google",
+    "image": "https://images.unsplash.com/photo-1678483789107-6402b5848d95?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=928",
+    "alt": "Google Logo"
+  },
+  {
+    "name": "Apple",
+    "image": "https://images.unsplash.com/photo-1621768216002-5ac171876625?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=874",
+    "alt": "Apple Logo"
+  },
+  {
+    "name": "Amazon",
+    "image": "https://images.unsplash.com/photo-1649734926695-1b1664e98842?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=862",
+    "alt": "Amazon Logo"
+  },
+  {
+    "name": "Meta",
+    "image": "https://images.unsplash.com/photo-1636051028886-0059ad2383c8?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870",
+    "alt": "Meta Logo"
+  },
+  {
+    "name": "Intel",
+    "image": "https://images.unsplash.com/photo-1649006708938-cf885c646df6?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=861",
+    "alt": "Intel Logo"
+  },
+  {
+    "name": "Dell",
+    "image": "https://images.unsplash.com/photo-1724139692307-22d24a55eeaf?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=737",
+    "alt": "Dell Logo"
+  },
+  {
+    "name": "HP",
+    "image": "https://images.unsplash.com/photo-1706879349377-bda8643cae8b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=881",
+    "alt": "HP Logo"
+  },
+  {
+    "name": "Facebook",
+    "image": "https://images.unsplash.com/photo-1649091245850-71ad5a18e117?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=862",
+    "alt": "Facebook Logo"
+  },
+  {
+    "name": "Instagram",
+    "image": "https://images.unsplash.com/photo-1649006865582-7267627f500c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=861",
+    "alt": "Instagram Logo"
+  },
+  {
+    "name": "WhatsApp",
+    "image": "https://images.unsplash.com/photo-1658497082000-b8c4d46addc9?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1032",
+    "alt": "WhatsApp Logo"
+  },
+  {
+    "name": "Twitter",
+    "image": "https://images.unsplash.com/photo-1618243615611-f64ebcb16f36?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870",
+    "alt": "Twitter Logo"
+  },
+  {
+    "name": "TikTok",
+    "image": "https://images.unsplash.com/photo-1649180551543-853bb064be2e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=862",
+    "alt": "TikTok Logo"
+  },
+  {
+    "name": "YouTube",
+    "image": "https://images.unsplash.com/photo-1649180543887-158357417159?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=862",
+    "alt": "YouTube Logo"
+  },
+  {
+    "name": "Netflix",
+    "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bmV0ZmxpeCUyMGxvZ298ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=800",
+    "alt": "Netflix Logo"
+  },
+  {
+    "name": "Spotify",
+    "image": "https://images.unsplash.com/photo-1658489958427-325ded050829?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1032",
+    "alt": "Spotify Logo"
+  },
+  {
+    "name": "Chrome",
+    "image": "https://images.unsplash.com/photo-1649006865574-8d077cefec17?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=861",
+    "alt": "Chrome Logo"
+  },
+  {
+    "name": "Tesla",
+    "image": "https://images.unsplash.com/photo-1597878865099-a30447234956?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870",
+    "alt": "Tesla Logo"
+  },
+  {
+    "name": "Toyota",
+    "image": "https://images.unsplash.com/photo-1669109777226-73e0ce597658?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870",
+    "alt": "Toyota Logo"
+  },
+  {
+    "name": "BMW",
+    "image": "https://images.unsplash.com/photo-1680844540129-48dacc7d5d88?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870",
+    "alt": "BMW Logo"
+  },
+  {
+    "name": "Mercedes-Benz",
+    "image": "https://images.unsplash.com/photo-1563694983011-6f4d90358083?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=774",
+    "alt": "Mercedes-Benz Logo"
+  },
+  {
+    "name": "Audi",
+    "image": "https://images.unsplash.com/photo-1570864770070-8e776551f5f4?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=774",
+    "alt": "Audi Logo"
+  },
+  {
+    "name": "Volkswagen",
+    "image": "https://images.unsplash.com/photo-1637760561008-c7423e2237f3?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870",
+    "alt": "Volkswagen Logo"
+  },
+  {
+    "name": "Chevrolet",
+    "image": "https://images.unsplash.com/photo-1590456744030-8b9128517cbb?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=916",
+    "alt": "Chevrolet Logo"
+  },
+  {
+    "name": "Lamborghini",
+    "image": "https://images.unsplash.com/photo-1625811354078-1e6a34132752?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=842",
+    "alt": "Lamborghini Logo"
+  },
+  {
+    "name": "Ferrari",
+    "image": "https://images.unsplash.com/photo-1687652073426-d1f648a1fd89?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=772",
+    "alt": "Ferrari Logo"
+  },
+  {
+    "name": "Porsche",
+    "image": "https://images.unsplash.com/photo-1586010336163-1cfc0b622b75?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cG9yc2NoZSUyMGxvZ298ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=800",
+    "alt": "Porsche Logo"
+  },
+  {
+    "name": "Pinterest",
+    "image": "https://images.unsplash.com/photo-1649091246451-158538654e49?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=862",
+    "alt": "Pinterest Logo"
+  },
+  {
+    "name": "LinkedIn",
+    "image": "https://images.unsplash.com/photo-1683201681334-f25eb7658958?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1032",
+    "alt": "LinkedIn Logo"
+  },
+  {
+    "name": "Reddit",
+    "image": "https://images.unsplash.com/photo-1616509091215-57bbece93654?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=774",
+    "alt": "Reddit Logo"
+  },
+  {
+    "name": "Discord",
+    "image": "https://images.unsplash.com/photo-1683029096295-7680306aa37d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZGlzY29yZCUyMGxvZ298ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=800",
+    "alt": "Discord Logo"
+  },
+  {
+    "name": "Telegram",
+    "image": "https://images.unsplash.com/photo-1637592156979-95f44c286423?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dGVsZWdyYW0lMjBsb2dvfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=800",
+    "alt": "Telegram Logo"
+  },
+  {
+    "name": "Nvidia",
+    "image": "https://images.unsplash.com/photo-1662947683395-1ce33bdcd094?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=928",
+    "alt": "Nvidia Logo"
+  },
+  {
+    "name": "GitHub",
+    "image": "https://images.unsplash.com/photo-1654277041218-84424c78f0ae?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Z2l0aHViJTIwbG9nb3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=800",
+    "alt": "GitHub Logo"
+  },
+  {
+    "name": "OpenAI",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8b3BlbmFpJTIwbG9nb3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=800",
+    "alt": "OpenAI Logo"
+  },
+  {
+    "name": "Visa",
+    "image": "https://images.unsplash.com/photo-1653389527286-604ab2dd2471?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dmlzYSUyMGxvZ298ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=800",
+    "alt": "Visa Logo"
+  },
+  {
+    "name": "McDonald's",
+    "image": "https://images.unsplash.com/photo-1696984476418-ca121804b427?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=735",
+    "alt": "McDonald's Logo"
+  },
+  {
+    "name": "KFC",
+    "image": "https://images.unsplash.com/photo-1713937186762-071dd69f5451?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870",
+    "alt": "KFC Logo"
+  }
+]
